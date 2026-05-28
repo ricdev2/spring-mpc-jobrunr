@@ -1,0 +1,15 @@
+spring:
+  main:
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        enabled: true
+        name: demo-mcp-server
+        version: 1.0.0
+        sse-endpoint: /sse
+      client:
+        connections:
+          my-local-server:
+            transport: sse
+            url: http://localhost:8080/mcp/sse
